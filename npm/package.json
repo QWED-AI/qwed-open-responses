@@ -1,7 +1,7 @@
 {
     "name": "qwed-open-responses",
     "version": "0.6.2",
-    "description": "Verification guards for AI agent outputs - Works with OpenAI, LangChain, Express.js",
+    "description": "Guards for AI agent tool calls and outputs, checked before they run: tool allowlists, argument checks, schemas, totals and state. Works with the OpenAI Responses API, LangChain and LlamaIndex; on npm as Express middleware.",
     "main": "dist/index.js",
     "types": "dist/index.d.ts",
     "files": [
