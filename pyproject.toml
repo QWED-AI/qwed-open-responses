@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "qwed-open-responses"
 version = "0.6.2"
-description = "Verification guards for OpenAI Responses API - Verify AI agent outputs before execution"
+description = "Guards for AI agent tool calls and outputs, checked before they run: tool allowlists, argument checks, schemas, totals and state. Works with the OpenAI Responses API, LangChain and LlamaIndex; on npm as Express middleware."
 readme = "README.md"
 license = {file = "LICENSE"}
 requires-python = ">=3.9"
